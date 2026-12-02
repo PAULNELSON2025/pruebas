@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Un homenaje romántico para Jaky por nuestros 6 meses de amor." />
+  <title>Jaky & Yo — 6 Meses de Amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-effects" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div id="petals" class="petals"></div>
+  </div>
+
+  <header class="topbar container">
+    <p class="brand">J + CM</p>
+    <button id="musicLikeBtn" class="chip" aria-label="Enviar latido de amor">💓 Un latido para ti</button>
+  </header>
+
+  <main class="container stack-lg">
+    <section class="hero card">
+      <p class="eyebrow">Mañana celebramos 6 meses</p>
+      <h1>Jaky, mi amor, mi <span>CM</span></h1>
+      <p id="typewriter" class="lead" aria-live="polite"></p>
+      <div class="hero-actions">
+        <button id="openLetterBtn" class="btn">Abrir carta especial</button>
+        <a href="#promesas" class="btn btn-ghost">Ver mis promesas</a>
+      </div>
+      <div class="metrics" role="list" aria-label="Resumen de nuestro amor">
+        <article class="metric" role="listitem">
+          <p class="metric-value" id="monthsCounter">0</p>
+          <p class="metric-label">meses contigo</p>
+        </article>
+        <article class="metric" role="listitem">
+          <p class="metric-value" id="smilesCounter">0</p>
+          <p class="metric-label">sonrisas por minuto cuando te pienso</p>
+        </article>
+        <article class="metric" role="listitem">
+          <p class="metric-value">∞</p>
+          <p class="metric-label">razones para elegirte</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <article class="card panel">
+        <h2>Nuestra esencia</h2>
+        <p>
+          Yo, ingeniero estadístico e informático, aprendí a modelar variables, tendencias y probabilidades.
+          Pero contigo entendí que el dato más poderoso no cabe en una tabla: <strong>la paz que siento cuando estás a mi lado</strong>.
+        </p>
+      </article>
+      <article class="card panel">
+        <h2>Lo que admiro de ti</h2>
+        <p>
+          Tú, profesora de inicial, transformas inocencia en aprendizaje y ternura en futuro.
+          Amas con paciencia, enseñas con vocación y abrazas con alma.
+          Eres una mujer extraordinaria, Jaky.
+        </p>
+      </article>
+    </section>
+
+    <section id="promesas" class="card promises">
+      <h2>Mis promesas para nosotros</h2>
+      <ul>
+        <li>Escucharte con atención, incluso en tus silencios.</li>
+        <li>Celebrar tus logros como si fueran míos.</li>
+        <li>Recordarte cada día lo valiosa, brillante y hermosa que eres.</li>
+        <li>Construir contigo un amor maduro, alegre y eterno.</li>
+      </ul>
+    </section>
+
+    <section class="card quote-box">
+      <blockquote>
+        “Si la vida es un proyecto, tú eres la mejor decisión de diseño que he tomado.”
+      </blockquote>
+      <p>Feliz 6 meses, mi vida. Te amo profundamente, Jaky. 🌹</p>
+    </section>
+  </main>
+
+  <section id="letterModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="letter-title">
+    <div class="modal-card card">
+      <button id="closeLetterBtn" class="close" aria-label="Cerrar carta">×</button>
+      <p class="eyebrow">Carta para ti</p>
+      <h2 id="letter-title">Mi Jaky hermosa</h2>
+      <p>
+        Gracias por llegar a mi vida y darle una dirección más luminosa. Desde que estás conmigo,
+        mi rutina se volvió ilusión, mi cansancio se volvió abrazo y mis metas tienen un “nosotros”.
+      </p>
+      <p>
+        Eres mi calma, mi impulso y mi alegría. Quiero seguir cuidándote, admirándote y amándote
+        con hechos, todos los días. Estos 6 meses son solo el comienzo de una historia inmensa.
+      </p>
+      <p class="signature">Con todo mi corazón, tu novio.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
